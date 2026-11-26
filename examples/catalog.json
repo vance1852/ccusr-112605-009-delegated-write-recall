@@ -1,0 +1,53 @@
+{
+  "inventory": {
+    "server": {
+      "epoch": 9,
+      "capacity": 120,
+      "file": "certificate",
+      "initial_payload": "current"
+    },
+    "clients": {
+      "A": {
+        "local_capacity": 20
+      },
+      "B": {
+        "local_capacity": 32
+      },
+      "C": {
+        "local_capacity": 32
+      }
+    },
+    "delegations": [
+      {
+        "client": "A",
+        "lease": "a9",
+        "epoch": 9,
+        "start": 8,
+        "end": 40,
+        "base": 1
+      }
+    ]
+  },
+  "payloads": {
+    "current": {
+      "bytes": 80,
+      "sha256": "d929cdeea7e6a0f46b59448d36a6fd491df8647cf292040508162ee5f6435ab8"
+    },
+    "work-a": {
+      "bytes": 8,
+      "sha256": "14f8f4bb8c0e79a02670a5fea5682da717a5b3d3dc7b1706f7a4bab9afae18c2"
+    },
+    "work-b": {
+      "bytes": 8,
+      "sha256": "774235099ed02720f646b6c08b094fb226955193e21bf243107366ab6eb2550e"
+    },
+    "unsynced": {
+      "bytes": 7,
+      "sha256": "109fa9f54c849bb7c2e983911b0d3d75bd7e947c157dee7c012ea29648058191"
+    },
+    "other": {
+      "bytes": 8,
+      "sha256": "3c4623849a49a53911c4a3e48d8cead8a1858960bccdea7a1b978d73ec2f06d7"
+    }
+  }
+}

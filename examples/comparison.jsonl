@@ -1,0 +1,9 @@
+{"time": 1, "kind": "write", "client": "A", "epoch": 9, "lease": "a9", "operation": "old-a", "start": 10, "payload": "work-a"}
+{"time": 2, "kind": "local_sync", "client": "A", "operation": "old-a", "outcome": "durable"}
+{"time": 3, "kind": "sync_server", "client": "A", "operation": "old-a"}
+{"time": 4, "kind": "server_epoch", "epoch": 10}
+{"time": 5, "kind": "capacity", "value": 80}
+{"time": 6, "kind": "server_receipt", "operation": "old-a", "epoch": 9, "outcome": "durable"}
+{"time": 7, "kind": "server_write", "epoch": 10, "client": "B", "operation": "new-b", "start": 10, "payload": "work-b"}
+{"time": 8, "kind": "return", "client": "A", "lease": "a9", "epoch": 9, "operation": "old-a", "local_outcome": "durable"}
+{"time": 9, "kind": "read", "client": "C", "start": 10, "end": 20}

@@ -1,0 +1,13 @@
+{"time": 1, "kind": "write", "client": "A", "epoch": 9, "lease": "a9", "operation": "e1", "start": 12, "payload": "work-a"}
+{"time": 2, "kind": "local_sync", "client": "A", "operation": "e1", "outcome": "durable"}
+{"time": 3, "kind": "write", "client": "A", "epoch": 9, "lease": "a9", "operation": "e2", "start": 28, "payload": "unsynced"}
+{"time": 4, "kind": "disconnect", "client": "A"}
+{"time": 5, "kind": "recall", "lease": "a9", "target": "A"}
+{"time": 6, "kind": "acquire", "client": "B", "start": 10, "end": 22}
+{"time": 7, "kind": "acquire", "client": "C", "start": 45, "end": 58}
+{"time": 8, "kind": "server_epoch", "epoch": 10}
+{"time": 9, "kind": "crash", "client": "A"}
+{"time": 12, "kind": "reconnect", "client": "A"}
+{"time": 13, "kind": "return", "client": "A", "lease": "a9", "epoch": 9, "operation": "e1", "local_outcome": "durable"}
+{"time": 14, "kind": "return", "client": "A", "lease": "a9", "epoch": 9, "operation": "e2", "local_outcome": "not_durable"}
+{"time": 15, "kind": "read", "client": "B", "start": 10, "end": 24}
